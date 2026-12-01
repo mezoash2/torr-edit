@@ -1,5 +1,6 @@
 http://bt1.archive.org:6969/announce
 http://bt2.archive.org:6969/announce
+http://tracker.23794.top:6969/announce
 http://tracker.beeimg.com:6969/announce
 http://tracker.dhitechnical.com:6969/announce
 http://tracker.internetwarriors.net:1337/announce
