@@ -33,6 +33,8 @@ udp://open.ftorrent.com:443/announce
 udp://open.stealth.si:80/announce
 udp://retracker.hotplug.ru:2710/announce
 udp://stairs.lat:6969/announce
+udp://t1.itrus.su:1212/announce
+udp://t2.itrus.su:1212/announce
 udp://torrent.tracker.durukanbal.com:6969/announce
 udp://tr4ck3r.duckdns.org:6969/announce
 udp://tracker-udp.gbitt.info:80/announce
