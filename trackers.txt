@@ -7,7 +7,6 @@ http://tracker.internetwarriors.net:1337/announce
 http://tracker.ipv6tracker.ru:80/announce
 http://tracker.mywaifu.best:6969/announce
 http://tracker.renfei.net:8080/announce
-http://tracker.waaa.moe:6969/announce
 http://wegkxfcivgx.ydns.eu:80/announce
 https://004430.xyz:443/announce
 https://1.tracker.eu.org:443/announce
@@ -41,6 +40,7 @@ udp://torrent.tracker.durukanbal.com:6969/announce
 udp://tr4ck3r.duckdns.org:6969/announce
 udp://tracker-udp.gbitt.info:80/announce
 udp://tracker.alt.cx:6969/announce
+udp://tracker.bunk.im:6969/announce
 udp://tracker.cn.nyaa.net:6969/announce
 udp://tracker.corpscorp.online:80/announce
 udp://tracker.dler.com:6969/announce
