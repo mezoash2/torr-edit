@@ -1,5 +1,6 @@
 http://bt1.archive.org:6969/announce
 http://bt2.archive.org:6969/announce
+http://echostar.ddnsfree.com:8080/announce
 http://tracker.23794.top:6969/announce
 http://tracker.beeimg.com:6969/announce
 http://tracker.dhitechnical.com:6969/announce
@@ -30,12 +31,14 @@ udp://open.demonii.com:1337/announce
 udp://open.ftorrent.com:443/announce
 udp://open.stealth.si:80/announce
 udp://retracker.hotplug.ru:2710/announce
+udp://seedpeer.net:6969/announce
 udp://stairs.lat:6969/announce
 udp://su-data.com:6969/announce
 udp://t.overflow.biz:6969/announce
 udp://t1.itrus.su:1212/announce
 udp://t2.itrus.su:1212/announce
 udp://torrent.tracker.durukanbal.com:6969/announce
+udp://tr.btube3.com:2010/announce
 udp://tr4ck3r.duckdns.org:6969/announce
 udp://tracker-udp.gbitt.info:80/announce
 udp://tracker.alt.cx:6969/announce
