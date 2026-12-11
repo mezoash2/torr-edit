@@ -30,6 +30,7 @@ udp://ns575949.ip-51-222-82.net:6969/announce
 udp://open.demonii.com:1337/announce
 udp://open.ftorrent.com:443/announce
 udp://open.stealth.si:80/announce
+udp://opentracker2.lain.moscow:6969/announce
 udp://retracker.hotplug.ru:2710/announce
 udp://seedpeer.net:6969/announce
 udp://stairs.lat:6969/announce
@@ -44,7 +45,6 @@ udp://tracker.alt.cx:6969/announce
 udp://tracker.bunk.im:6969/announce
 udp://tracker.cn.nyaa.net:6969/announce
 udp://tracker.corpscorp.online:80/announce
-udp://tracker.cyberia.is:6969/announce
 udp://tracker.dler.com:6969/announce
 udp://tracker.ducks.party:1984/announce
 udp://tracker.evergarden.uk:1914/announce
